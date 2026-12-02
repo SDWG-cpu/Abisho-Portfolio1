@@ -12,3 +12,30 @@
 @media(max-width:900px){.hero-grid{gap:28px}.portrait-frame{height:420px}.orbit-a{width:400px;height:400px}.orbit-b{width:450px;height:450px}.about-grid{gap:40px}.projects-grid{grid-template-columns:1fr 1fr}.project-large{grid-column:span 2}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:45px}}
 @media(max-width:640px){.container{width:min(100% - 36px,520px)}.nav-wrap{height:70px}.brand{font-size:11px}.header-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:23px;height:2px;background:#e9e1fa}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;padding:20px 24px 24px;background:#171329;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.main-nav.open{display:flex}.nav-link{font-size:13px}.section{padding:78px 0}.hero{padding:58px 0 28px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:45px}.hero h1{font-size:49px;letter-spacing:-2.8px}.hero h2{font-size:21px}.hero-description{font-size:13px}.hero-meta{gap:25px;margin-top:35px}.hero-meta strong{font-size:15px}.hero-meta span{font-size:9px}.hero-visual{max-width:350px;padding:15px}.portrait-frame{height:410px;border-radius:135px 135px 12px 12px}.orbit-a{width:350px;height:350px;left:0;top:45px}.orbit-b{width:390px;height:390px;left:-20px;top:25px}.card-code{right:-2px;top:90px}.card-location{left:-8px;bottom:65px}.scroll-hint{margin-top:35px;font-size:7px}.section-heading{margin-bottom:32px}.section-heading h2,.contact-copy h2{font-size:34px;letter-spacing:-1.5px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.about-text .lead{font-size:15px}.about-panel{padding:22px 19px}.info-row{font-size:10px}.info-row strong{font-size:10px}.skills-section{padding-top:45px}.skills-grid{gap:10px}.skill-card{padding:19px 15px}.skill-card p{font-size:10px;min-height:70px}.projects-heading{display:block}.projects-heading .section-subtitle{margin-top:14px}.projects-grid{grid-template-columns:1fr}.project-large{grid-column:auto}.project-art,.project-large .project-art{height:220px}.project-info{padding:18px 16px}.contact-grid{gap:45px}.contact-form{padding:22px 18px}.footer-inner{padding:20px 0;flex-wrap:wrap}.footer-inner p{order:3;width:100%;margin:0}.footer-brand{font-size:10px}.back-top{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Дополнительные блоки лабораторной работы № 7. Общая визуальная система сохранена. */
+.program-section,.future-section,.qualities-section,.achievements-section{background:linear-gradient(180deg,rgba(24,19,42,.35),rgba(16,13,28,0))}
+.program-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:15px}
+.program-card,.quality-card{padding:27px 24px;background:rgba(29,24,48,.75);border:1px solid var(--line);border-radius:10px;transition:.25s}
+.program-card:hover,.quality-card:hover{transform:translateY(-4px);border-color:rgba(167,139,250,.4)}
+.program-main{background:linear-gradient(145deg,rgba(52,39,82,.9),rgba(29,24,48,.85))}
+.program-number{font-size:8px;letter-spacing:1.6px;color:#b79aff;font-weight:700}
+.program-card h3,.quality-card h3,.future-step h3,.achievement-panel h3{font:700 17px var(--display);margin:18px 0 10px}
+.program-card p,.quality-card p,.future-step p,.achievement-panel p{font-size:11px;color:#a49ab5;line-height:1.9;margin:0}
+.future-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:start}
+.future-copy p{font-size:13px;color:var(--muted);line-height:2;margin:0 0 18px}
+.future-copy .lead{font-size:17px;color:#e8e2f5;line-height:1.8}
+.future-steps{display:flex;flex-direction:column;gap:0}
+.future-step{display:flex;gap:22px;padding:20px 0;border-bottom:1px solid var(--line)}
+.future-step:first-child{padding-top:0}
+.future-step>span,.quality-card>span{font:700 11px var(--display);color:#a98df5;letter-spacing:1px}
+.future-step h3{margin:0 0 7px}
+.qualities-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.quality-card{min-height:180px}
+.quality-card h3{margin-top:22px}
+.achievement-panel{display:flex;gap:22px;align-items:flex-start;padding:30px;background:linear-gradient(145deg,#211b38,#171329);border:1px solid var(--line);border-radius:11px}
+.achievement-mark{font-size:27px;color:#b59aff}
+.achievement-panel h3{margin:0 0 10px}
+@media(max-width:900px){.program-grid{grid-template-columns:1fr 1fr}.program-main{grid-column:span 2}.future-grid{gap:38px}.qualities-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.program-grid,.future-grid,.qualities-grid{grid-template-columns:1fr}.program-main{grid-column:auto}.program-card,.quality-card{padding:22px 19px}.future-grid{gap:28px}.future-step{gap:15px}.achievement-panel{padding:23px 19px;gap:14px}}
